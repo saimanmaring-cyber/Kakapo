@@ -28,15 +28,15 @@ mkdir -p "$OUTPUT_APP/Contents/MacOS" "$OUTPUT_APP/Contents/Resources"
 
 cp "$BIN_PATH" "$OUTPUT_APP/Contents/MacOS/$APP_NAME"
 chmod +x "$OUTPUT_APP/Contents/MacOS/$APP_NAME"
-cp "$PROJECT_DIR/Info.plist" "$OUTPUT_APP/Contents/Info.plist"
+cp "$PROJECT_DIR/App/Info.plist" "$OUTPUT_APP/Contents/Info.plist"
 printf "APPL????" > "$OUTPUT_APP/Contents/PkgInfo"
 
 if [[ -d "$PROJECT_DIR/Resources" ]]; then
     cp -a "$PROJECT_DIR/Resources/." "$OUTPUT_APP/Contents/Resources/"
 fi
 
-if [[ -f "$PROJECT_DIR/PrivacyInfo.xcprivacy" ]]; then
-    cp "$PROJECT_DIR/PrivacyInfo.xcprivacy" "$OUTPUT_APP/Contents/Resources/PrivacyInfo.xcprivacy"
+if [[ -f "$PROJECT_DIR/App/PrivacyInfo.xcprivacy" ]]; then
+    cp "$PROJECT_DIR/App/PrivacyInfo.xcprivacy" "$OUTPUT_APP/Contents/Resources/PrivacyInfo.xcprivacy"
 fi
 
 if [[ -n "${CODESIGN_IDENTITY:-}" ]]; then

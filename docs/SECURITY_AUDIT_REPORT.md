@@ -27,13 +27,13 @@ Before pushing to a public GitHub repository, complete the manual actions listed
 
 | File / Component | Lines | Purpose |
 | --- | --- | --- |
-| `Kakapo/Package.swift` | 15 | SwiftPM manifest (macOS 14.0+) |
-| `Kakapo/Info.plist` | 30 | Bundle metadata (`com.kanshou.Kakapo`, `LSUIElement = true`) |
-| `Kakapo/Sources/Models.swift` | 786 | Data models, JSON persistence, audio players, `TimerViewModel` |
-| `Kakapo/Sources/NotchWindowController.swift` | 376 | `NSPanel` lifecycle, notch detection, event monitors, `AppDelegate` |
-| `Kakapo/Sources/NotchViews.swift` | 921 | Notch container, progress bar, expanded Timer & History views |
-| `Kakapo/Sources/ScrollableRoundDial.swift` | 240 | Interactive scroll/drag circular dial (`NSViewRepresentable`) |
-| `Kakapo/Sources/PixelBuddyView.swift` | 81 | `Canvas`-rendered 11×9 pixel Kakapo companion |
+| `Kakapo/Package.swift` | 15 | SwiftPM manifest (macOS 14.0+, `path: "Sources/Kakapo"`) |
+| `Kakapo/App/Info.plist` | 30 | Bundle metadata (`com.kanshou.Kakapo`, `LSUIElement = true`) |
+| `Kakapo/Sources/Kakapo/Models/Models.swift` | 786 | Data models, JSON persistence, audio players, `TimerViewModel` |
+| `Kakapo/Sources/Kakapo/Window/NotchWindowController.swift` | 376 | `NSPanel` lifecycle, notch detection, event monitors, `AppDelegate` |
+| `Kakapo/Sources/Kakapo/Views/NotchViews.swift` | 921 | Notch container, progress bar, expanded Timer & History views |
+| `Kakapo/Sources/Kakapo/Views/ScrollableRoundDial.swift` | 240 | Interactive scroll/drag circular dial (`NSViewRepresentable`) |
+| `Kakapo/Sources/Kakapo/Views/PixelBuddyView.swift` | 81 | `Canvas`-rendered 11×9 pixel Kakapo companion |
 | `Kakapo.app/Contents/_CodeSignature/CodeResources` | — | Ad-hoc code signature verification |
 | `Kakapo.app/Contents/MacOS/Kakapo` | — | Mach-O `arm64` binary inspection (`otool -L`, `otool -l`, `codesign`) |
 | `Kakapo.app/Contents/Resources/*` | 7 files | `AppIcon.icns`, `kakapo_call.m4a`, `study_music.m4a`, `milestone.wav`, `tick*.wav` |
