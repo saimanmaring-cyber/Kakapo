@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager & Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+build/
+dist/
+
+# Built app bundles & installers
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.dSYM/
+*.dSYM.zip
+
+# Signing credentials & secrets (NEVER commit)
+*.p12
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+*.keychain
+*.keychain-db
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Editor & tool artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
